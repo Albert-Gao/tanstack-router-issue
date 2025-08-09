@@ -1,0 +1,14 @@
+{
+    "cSpell.words": [
+        "Ipplets",
+        "mjsx",
+        "mtsx",
+        "prefs",
+        "qwer",
+        "TTFB"
+    ],
+    "chat.instructionsFilesLocations": {
+        ".github/instructions": false, // disable auto inclusion
+        "src/specific/instructions": true // enable for this folder only
+    }
+}
